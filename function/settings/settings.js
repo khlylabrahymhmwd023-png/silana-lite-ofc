@@ -14,9 +14,9 @@ global.setting = {
  }
 
 global.info = {
- nomerbot : '212605784394',
+ nomerbot : '
  pairingNumber : '212605784394',
- figlet: 'silanalite', // create a start console display
+ figlet: 'silanal212605784394',ite', // create a start console display
  nomorwa : '212605784394',
  nameown : 'NOUREDDINE',
  nomerown : '212717457920',
